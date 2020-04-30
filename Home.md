@@ -6,7 +6,7 @@ This are the main components:
 
 * NodeMCU
 * Temperature sensor DHT22
-* Relay SLA-05VDC-SL-C 30A for 1HP 120VAC or 1/2HP 240VAC
+* [Relay SLA-05VDC-SL-C 30A for 1HP 120VAC or 1/2HP 240VAC](https://www.amazon.com/SMAKN%C2%AE-1-Channel-Module-Optocoupler-Trigger/dp/B00M3MDE10?currency=USD&language=en_US&ref_=nav_custrec_signin)
 * Digit LED Display TM1637
 * 2 push bottons
 * 5V DC power supply
